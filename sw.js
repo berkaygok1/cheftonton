@@ -1,6 +1,6 @@
 // Şef Tonton: Kraliyet Pastanesi — Otomatik Güncellenen Offline Service Worker (Android + iOS + Font Cache)
 const CACHE_NAME = 'chef-tonton-__CACHE_VERSION__';
-const FONT_CACHE = 'chef-tonton-fonts-v1';
+const FONT_CACHE = 'chef-tonton-fonts-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',
